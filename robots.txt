@@ -1,4 +1,7 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://lkcrla1-gif.github.io/sitemap.xml
+User-agent: OAI-SearchBot
+Allow: /
+
+Sitemap: https://lkcrla1-gif.github.io/gamseong-gopchang/sitemap.xml
